@@ -16,8 +16,12 @@ I build **infrastructure for AI agents** — the layer that lets coding agents r
 
 #### Upstream contributions
 
-- [**stablyai/orca**](https://github.com/stablyai/orca) — Run a fleet of coding agents on desktop, mobile and remote runtimes. Merged: [Kerberos / GSSAPI SSH hosts via system OpenSSH](https://github.com/stablyai/orca/pull/7507), [settings gated on host connection](https://github.com/stablyai/orca/pull/9410), [guidance when a remote runtime is unreachable](https://github.com/stablyai/orca/pull/6637).
-- [**riba2534/herdrx**](https://github.com/riba2534/herdrx) — Self-hosted multi-host remote terminal workspace. Merged 7 PRs: SSH ProxyJump and Kerberos access, structured chat view with image attachments and voice input, workspace restore when switching between desktop and phone, themes.
+- [**stablyai/orca**](https://github.com/stablyai/orca) — Run a fleet of coding agents on desktop, mobile and remote runtimes.
+  - **Plugin system** — my plugin host (#7506) was adopted as the kernel base of [#8549](https://github.com/stablyai/orca/pull/8549) (co-author).
+  - **Inline terminal images** — my three-protocol integration (#7775) fed into [#19512](https://github.com/stablyai/orca/pull/19512) (co-author).
+  - **Pairing guard** — [#27166](https://github.com/stablyai/orca/pull/27166) reimplements my self-pairing check from #9137 (co-author) · **Android over ADB** — [#37128](https://github.com/stablyai/orca/pull/37128) (co-author).
+  - **Authored** — [Kerberos / GSSAPI SSH hosts](https://github.com/stablyai/orca/pull/7507) · [settings gated on host connection](https://github.com/stablyai/orca/pull/9410) · [guidance for unreachable remote runtimes](https://github.com/stablyai/orca/pull/6637).
+- [**riba2534/herdrx**](https://github.com/riba2534/herdrx) — Self-hosted multi-host remote terminal workspace. 7 merged PRs (SSH ProxyJump and Kerberos access, structured chat view with image attachments and voice input, workspace restore across desktop and phone, themes), plus Tailcat transcript reading and six new agent-session readers merged via [#22](https://github.com/riba2534/herdrx/pull/22).
 - [**thedotmack/claude-mem**](https://github.com/thedotmack/claude-mem) — Persistent memory across agent sessions. Merged: [opt-in local recording of advisor tool calls](https://github.com/thedotmack/claude-mem/pull/3165).
 
 #### Personal tools
